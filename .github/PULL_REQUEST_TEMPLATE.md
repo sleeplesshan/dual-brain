@@ -9,15 +9,15 @@ The motivation — what problem it solves or what it improves.
 ## Type of change
 
 - [ ] 🐛 Bug fix (skill behaves correctly again)
-- [ ] 💡 Persona / protocol improvement
-- [ ] 🧩 New debate pattern or variant
+- [ ] 💡 Review or verification workflow
+- [ ] 🧪 Autonomous improvement or evaluation
 - [ ] 🗂️ Project memory behavior
 - [ ] 📖 Docs / README
 - [ ] 🔧 Other
 
 ## How was it tested?
 
-Describe a real task you ran with the updated skill and what you observed (e.g. "asked it to design X — Memory Intake loaded prior constraints, Right Brain grilled the assumptions, Left Brain caught a race condition against the real docs, synthesis combined both").
+Describe the task, relevant constraints and observed result. For experiments, compare the baseline and selected candidate, mention any failed checks and explain why the search stopped. Identify the host and mode if they affect the result.
 
 If memory behavior changed, note which cases you tested:
 

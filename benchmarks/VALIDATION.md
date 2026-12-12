@@ -1,6 +1,6 @@
 # Validation records
 
-## Autonomous improvement — 2026-12-12
+## v1.8.0 — Autonomous Improvement (2026-12-12)
 
 The skill format check, all 28 local regression tests and portable prompt freshness check passed. The core suite dry run planned 15 cases.
 
