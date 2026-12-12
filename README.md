@@ -1,6 +1,6 @@
 # Dual-Brain
 
-[English](README.md) | [한국어](README.ko.md)
+[English](README.md) | [한국어](README.ko.md) | [Release notes](https://github.com/sleeplesshan/dual-brain/releases/latest) | [Ask a question](https://github.com/sleeplesshan/dual-brain/issues/new?template=question.md)
 
 [목표와 평가 기준으로 시작하는 방법 · 한국어](README.ko.md#목표와-평가-기준으로-개선하기)
 
@@ -58,6 +58,8 @@ Or install for one repository:
 ```bash
 git clone https://github.com/sleeplesshan/dual-brain.git .agents/skills/dual-brain
 ```
+
+To update a Git installation, run `git pull --ff-only` inside the existing skill directory. For a saved prompt, replace it with the full [portable prompt](PORTABLE.md) or download `PORTABLE.md` from the [latest release](https://github.com/sleeplesshan/dual-brain/releases/latest).
 
 Existing installations under `~/.codex/skills/dual-brain` that your client already discovers can be updated in place. Avoid installing duplicate copies with the same skill name. Keep `SKILL.md` and `references/` together; the entrypoint loads supporting guidance when needed. No runtime dependency is required for the skill.
 

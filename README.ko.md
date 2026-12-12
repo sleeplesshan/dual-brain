@@ -1,6 +1,6 @@
 # Dual-Brain
 
-[English](README.md) | **한국어**
+[English](README.md) | **한국어** | [릴리스 노트](https://github.com/sleeplesshan/dual-brain/releases/latest) | [사용법 질문하기](https://github.com/sleeplesshan/dual-brain/issues/new?template=question.md)
 
 Dual-Brain은 설계와 구현을 두 관점에서 검토하고, 목표와 평가 기준에 따라 반복 실험을 수행하는 AI 에이전트 스킬입니다. 우뇌는 문제의 원인과 전체 구조를 살피고, 좌뇌는 구현과 측정 결과를 검증합니다. 메인 에이전트는 두 관점을 종합해 직접 수정하고 최종 결과를 확인합니다.
 
@@ -85,7 +85,7 @@ git pull --ff-only
 
 `SKILL.md`와 `references/`를 함께 유지해야 합니다. 상세 지침은 필요한 경우에만 읽으며, 스킬 자체에는 별도의 실행 패키지가 필요하지 않습니다.
 
-Claude Code에서는 `~/.claude/skills/dual-brain` 또는 프로젝트의 `.claude/skills/dual-brain`에 설치하고 `/dual-brain`으로 호출합니다. 나머지 환경은 위 표와 [상세 안내](references/platforms.md)를 참고하세요. 붙여 넣기용 `PORTABLE.md`는 별도의 Python 실행 없이 사용할 수 있습니다.
+Claude Code에서는 `~/.claude/skills/dual-brain` 또는 프로젝트의 `.claude/skills/dual-brain`에 설치하고 `/dual-brain`으로 호출합니다. 나머지 환경은 위 표와 [상세 안내](references/platforms.md)를 참고하세요. 붙여 넣기용 `PORTABLE.md`는 별도의 Python 실행 없이 사용할 수 있습니다. 이전에 저장한 프롬프트는 [최신 릴리스](https://github.com/sleeplesshan/dual-brain/releases/latest)에서 `PORTABLE.md`를 내려받아 전체 내용을 교체하세요.
 
 ### Grok Bot·Muse에게 설치 맡기기
 

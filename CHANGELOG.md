@@ -1,11 +1,12 @@
 # Changelog
 
-## Autonomous improvement (2026-12-12)
+## v1.8.0 — Autonomous Improvement (2026-12-12)
 
 - A goal and evaluation criteria can now drive repeated experiments. The agent measures the baseline, tests reversible changes and keeps the best verified result within scope and budget.
 - Adds guidance for GPT-6.3 Astra with Persistent, shorter sessions and other models. Selection stays with the host. Read-only reviews and clean results remain supported.
 - Adds checks for noisy timing, hidden errors and output quality, plus recovery after interruptions and failed confirmation.
 - Includes a standalone catalog optimization task, evaluator tests, updated English and Korean examples and the regenerated portable prompt.
+- Updates bug reports and feature requests to capture evaluation criteria, candidate comparisons and stopping conditions. A dedicated question template replaces the inactive Discussions link.
 
 ## Documentation update — Agent-directed installation (2026-11-07)
 

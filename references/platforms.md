@@ -1,6 +1,6 @@
 # Platform setup and compatibility
 
-Documentation checked 2026-11-07. Use the same `SKILL.md` and references across hosts; do not copy Codex tool names or model IDs into other products. **Documented installation, portable prompt use, and runtime verification are different claims.** This release's behavioral checks run in the available Codex harness, not all five products.
+Installation routes checked 2026-11-07. Persistent guidance updated 2026-12-12. Use the same `SKILL.md` and references across hosts; do not copy Codex tool names or model IDs into other products. **Documented installation, portable prompt use, and runtime verification are different claims.** This release's behavioral checks run in the available Codex harness, not all five products.
 
 | Environment | Distribution route | Review execution |
 |---|---|---|
@@ -24,6 +24,8 @@ git clone https://github.com/sleeplesshan/dual-brain.git .agents/skills/dual-bra
 ```
 
 Invoke `$dual-brain` in Codex CLI/IDE, or select the skill using the client's skill picker. Update an existing discovered `~/.codex/skills/dual-brain` checkout in place rather than adding a duplicate. [Official skill documentation](https://learn.chatgpt.com/docs/build-skills).
+
+For sustained experiments on GPT-6.3 Astra, select Persistent in the host when available. See [reasoning modes](runtime.md#persistent-and-other-reasoning-modes) and the [improvement loop](improvement.md) for handling budgets, comparing results and resuming work. Other models can use the same criteria without Persistent.
 
 ## Claude Code
 
