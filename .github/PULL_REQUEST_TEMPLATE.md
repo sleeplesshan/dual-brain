@@ -32,10 +32,11 @@ If memory behavior changed, note which cases you tested:
 
 ## Checklist
 
-- [ ] `SKILL.md` keeps the fixed order (memory intake → Right Brain grills → Left Brain verifies → dual synthesis → memory auto-save/compaction → review prompt).
+- [ ] The workflow respects the requested scope, reconciles material findings and verifies the final state.
 - [ ] The `description:` frontmatter still accurately reflects when the skill triggers.
 - [ ] README is updated if behavior changed.
-- [ ] Memory changes, if any, are auto-saved only for durable non-sensitive project context and followed by a review prompt.
+- [ ] Memory writes, if any, are in scope and preserve only durable, non-sensitive decisions.
 - [ ] `.dual-brain/MEMORY.md` is treated as advisory context, not absolute truth.
 - [ ] Memory compaction, if relevant, keeps decision-value, updates tiers, and archives stale noise.
+- [ ] For improvement tasks, I checked the baseline, constraints, final outcome and reason for stopping.
 - [ ] I tested this against at least one real task.
