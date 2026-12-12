@@ -81,7 +81,7 @@ If either Bot cannot open the installer link, paste the linked installer's text.
 
 ## Portable file and updates
 
-`PORTABLE.md` is a generated, self-contained prompt containing the core workflow and runtime/memory rules. It needs no Python at use time. When maintaining this repository, regenerate and check it with:
+`PORTABLE.md` is a generated, self-contained prompt containing the core workflow, improvement loop and runtime/memory rules. It needs no Python at use time. When maintaining this repository, regenerate and check it with:
 
 ```bash
 python3 scripts/export_portable.py

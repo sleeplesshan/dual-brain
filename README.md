@@ -2,9 +2,32 @@
 
 [English](README.md) | [한국어](README.ko.md)
 
-**한국어 안내:** 거시적 설계 검토와 미시적 코드 검증을 결합하는 스킬입니다. [한국어 설명과 설치·사용법](README.ko.md)을 확인하세요.
+[목표와 평가 기준으로 시작하는 방법 · 한국어](README.ko.md#목표와-평가-기준으로-개선하기)
 
-A portable skill for complementary review and durable project memory. The Right Brain takes the macro view of the problem, architecture, and cross-component effects; the Left Brain takes the micro view of contracts, edge cases, and actual code. The main agent turns both into a finished result.
+Dual-Brain reviews designs, verifies implementations and runs experiments to improve a result. Right Brain looks for the cause of a problem across the system. Left Brain checks contracts, edge cases and measurements. The main agent implements the change and verifies the result.
+
+## Improve a result with a goal and criteria
+
+Give the skill a goal and a way to judge the outcome. For example, use one of these requests in your project.
+
+```text
+$dual-brain Get search p95 below 120 ms on the existing replay.
+Keep response bodies identical and peak memory under 256 MiB.
+
+$dual-brain Reduce failed imports on our regression set to zero.
+Every previously valid row must still produce the same output.
+
+$dual-brain Improve the outage notice. In 65 characters or fewer,
+preserve the exact time window and give customers a working alternative.
+```
+
+The agent measures a baseline, forms a hypothesis, implements a candidate and checks it against the same criteria. It uses failures to choose the next experiment and keeps the best verified result. A faster candidate with incorrect output loses. The [improvement loop](references/improvement.md) stops at a verified target, a limit, a blocker or when further experiments lack a credible payoff. You can specify a time or trial budget.
+
+For **GPT-6.3 Astra with Persistent**, enable Persistent mode under Settings → General in the ChatGPT desktop app, select GPT-6.3 Astra and choose ∞ beside the reasoning slider. The skill uses the selected mode. Persistent can use significantly more tokens. See [OpenAI's long-running work guide](https://learn.chatgpt.com/docs/long-running-work).
+
+Other models use the same criteria. A shorter session prioritizes high-impact checks and final confirmation. A longer session can test alternative explanations and fresh inputs. The skill never switches models or turns on Persistent for you.
+
+## Review a design or implementation
 
 Dual-Brain is useful for ambiguous designs, risky refactors, unfamiliar integrations, and recurring project decisions. Simple edits use a short local review instead of paying for unnecessary agents. It does not guarantee better results or lower latency on every task.
 
@@ -72,7 +95,7 @@ Use dual-brain with two sequential reviewers for this risky migration.
 Use dual-brain to review this code. If no actionable issue is supported, leave it unchanged.
 ```
 
-Normal automatic discovery remains enabled. The narrower description targets tasks that benefit from complementary review rather than all development work.
+Automatic discovery remains enabled for complementary review and goal-driven optimization. A review-only request stays read-only.
 
 ## Workflow
 
@@ -90,7 +113,7 @@ The exact contract lives in [SKILL.md](SKILL.md). Tool adaptation and model sele
 
 ## Current Codex and models
 
-The workflow inherits the selected model and reasoning effort. It checks actual runtime capabilities instead of assuming that all clients expose the same tool names, fork behavior, or model choices.
+The workflow inherits the selected model and reasoning mode. It checks actual runtime capabilities instead of assuming that all clients expose the same tool names, fork behavior, or model choices.
 
 Keep model selection in the host. This protocol does not pin a model catalog or transplant provider-specific settings between products. Native delegation, local two-pass review, and conversation-only review are distinct capability modes; see [runtime guidance](references/runtime.md).
 
@@ -115,6 +138,8 @@ python3 -m unittest discover -s benchmarks/tests -v
 python3 benchmarks/bench.py run --suite core5 --dry-run
 python3 scripts/export_portable.py --check
 ```
+
+To evaluate autonomous improvement, try the separate [catalog task](benchmarks/README.md#autonomous-improvement-task). It measures latency, incorrect prices and peak traced allocation on the same batches. The core suite covers review and memory.
 
 Live runs consume model time and use your configured CLI environment:
 
